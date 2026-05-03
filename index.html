@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Jenny & Kevin ❤️</title>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="page">
+    <section class="love-card">
+      <div class="date-wrapper">
+        <p class="small-text">________________________________</p>
+        <h1 class="animated-date" id="animatedDate">03/01/2026</h1>
+      </div>
+
+      <section class="photo-frame-section">
+        <div class="photo-frame">
+          <div class="heart heart-one">❤️</div>
+          <div class="heart heart-two">💕</div>
+          <div class="heart heart-three">💖</div>
+
+          <div class="photo-container">
+            <img src="assets/foto.jpeg" alt="Foto de Jenny y Kevin" class="couple-photo" />
+          </div>
+
+          <h2 class="names">Jenny&Kevin</h2>
+        </div>
+      </section>
+
+      <section class="message-section">
+        <p>
+          En una leyenda japonesa<br />
+          Se dice que dos personas que ya estan destinadas a encontrarse estan unidas por un hilo rojo invisible.
+        </p>
+
+        <p>
+          Este hilo puede estirarse, enredarse o perderse... pero jamas se va romper
+        </p>
+
+        <p>
+          Y mi hilo rojo ha estado unido junto al tuyo, porque desde que nos encontramos hemos sido dos novios inseparables 👉🏻👈🏻
+        </p>
+
+        <p>
+          Y espero que ese hilo rojo siempre este unido a
+          <span class="pink-word">TI</span>
+        </p>
+
+        <p class="love-text">
+          Te amo mucho muchote miamor❤️
+        </p>
+
+        <p class="happy-text">
+          ❤️Feliz 4 meses ❤️
+        </p>
+
+        <button class="emoji-button" id="openVideoButton" aria-label="Abrir video especial">
+          <span class="emoji">🥹</span>
+          <span class="touch-text">tócame</span>
+        </button>
+      </section>
+    </section>
+  </main>
+
+  <div class="video-modal" id="videoModal">
+    <div class="video-box">
+      <button class="close-button" id="closeVideoButton" aria-label="Cerrar video">×</button>
+
+      <h3>Para ti, mi amor ❤️</h3>
+
+      <video id="loveVideo" class="love-video" controls playsinline>
+        <source src="assets/video.mp4" type="video/mp4" />
+        Tu navegador no puede reproducir este video.
+      </video>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
